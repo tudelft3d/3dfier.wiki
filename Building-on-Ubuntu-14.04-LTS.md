@@ -2,7 +2,7 @@ To get 3dfier (as of jan 2016) running on a Ubuntu 14.04 LTS machine the followi
 
 * apt-get install `libtriangle-dev`
 * compile and install your own copies of yaml-cpp, GDAL v1.11.3, LASZIP v2.2.0, LIBLAS
-* then tell make where to find your freshly compiled software, eg. from the root directory of 3dfier:
+* then tell cmake where to find your freshly compiled software, eg. from the root directory of 3dfier:
 ```
 mkdir build
 cd build
