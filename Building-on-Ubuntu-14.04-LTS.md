@@ -1,6 +1,6 @@
 To get 3dfier (as of nov 2016) running on a Ubuntu 14.04 LTS machine the following works:
 
-* compile and install your own copies of yaml-cpp, GDAL v2.1.0, LASZIP v2.2.0, LIBLAS
+* compile and install your own copies of yaml-cpp, GDAL v2.1.0, LASZIP v2.2.0, LIBLAS and boost
 * then tell cmake where to find your freshly compiled software, eg. from the root directory of 3dfier:
 
 ```
