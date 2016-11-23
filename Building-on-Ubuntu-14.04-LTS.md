@@ -17,4 +17,16 @@ cmake \
 -DLIBLAS_LIBRARY=/home/rypeters/localsystem/usr/lib/liblas.so \
 ..
 ```
+```
+$ cmake .. 
+-DLIBLASC_LIBRARY=/home/rypeters/localsystem/usr/lib/liblas_c.so 
+-DLIBLAS_INCLUDE_DIR=/home/rypeters/localsystem/usr/include 
+-DLIBLAS_LIBRARY=/home/rypeters/localsystem/usr/lib/liblas.so 
+-DLASZIP_INCLUDE_DIR=/home/rypeters/localsystem/usr/include/ 
+-DLASZIP_LIBRARY=/home/rypeters/localsystem/usr/lib/liblaszip.so 
+-DGDAL_INCLUDE_DIR=/home/rypeters/localsystem/usr/include 
+-DGDAL_LIBRARY=/home/rypeters/localsystem/usr/lib/libgdal.so 
+-DYAMLCPP_INCLUDE_DIR=/home/hledoux/software/yaml-cpp/include/ 
+-DYAMLCPP_LIBRARY=/home/hledoux/software/yaml-cpp/build/libyaml-cpp.so
+```
 (here the self-compiled dependencies were installed to `/home/rypeters/localsystem/`)
