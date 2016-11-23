@@ -1,6 +1,6 @@
 To get 3dfier (as of nov 2016) running on a Windows 10 64-bit machine the following works:
 
-1. Download and install Boost precompiled binaries; https://sourceforge.net/projects/boost/files/boost-binaries/1.62.0/boost_1_62_0-msvc-14.0-64.exe
+1. Download and install Boost precompiled binaries (Visual Studio 2015, 64-bit; boost_1_62_0-msvc-14.0-64.exe) https://sourceforge.net/projects/boost/files/boost-binaries
 2. Download and install OSGeo4W64 https://trac.osgeo.org/osgeo4w/
 3. Compile and install your own copies of Yaml-cpp and CGAL
 4. Set the path to the include folders in Project->C/C++->General->Additional Include Directories
