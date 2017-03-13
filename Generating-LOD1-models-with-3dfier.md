@@ -1,5 +1,3 @@
-# Generating LOD1 models with 3dfier
-
 Goal: In this tutorial you will learn how to generate 3D city models from open data using extrusion and the open-source software [3dfier](https://github.com/tudelft3d/3dfier).
 
 ## Introduction to extrusion
