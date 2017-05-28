@@ -5,4 +5,4 @@
 	* [[Extracting building footprints from OpenStreetMap]]
 * Usage
 	* [[General 3dfier tutorial to generate LOD1 models]]
-* Output
+* [[Output]]
