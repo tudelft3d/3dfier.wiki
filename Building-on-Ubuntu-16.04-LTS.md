@@ -1,0 +1,15 @@
+To install *GDAL* on Ubuntu 16.04 LTS it is probably the easiest to add one of the *ubuntugis* repositories, either [*ubuntugis-stable*](https://launchpad.net/~ubuntugis/+archive/ubuntu/ppa?field.series_filter=xenial) or [*ubuntugis-unstable*](https://launchpad.net/~ubuntugis/+archive/ubuntu/ubuntugis-unstable?field.series_filter=xenial). Both contains *GDAL* >= 2.1.
+
+*CGAL* (`libcgal-dev`), *Boost* (`libboost-all-dev`) and *yaml-cpp* (`libyaml-cpp0.5v5`) are part of the *Ubuntu Universe* repository.
+
+Once you have all the repos added, you can use a package manager, e.g. `apt` or *Synaptic* to install them.
+
+*LASzip*, *libLAS* and *3dfier* need to be built manually in this order, and this is what the [build script](https://github.com/tudelft3d/3dfier/blob/master/ressources/build_ubuntu1604.sh) can do for you. It downloads and compiles these three packages into their own directory, and takes care that *libLAS* is compiled with *LASzip* support and that *3dfier* can find the executables of both. We try to take care that the download links are up to date with the upcoming releases. However, if you notice that the links are outdated, just change them in the script. For example at:
+
+`wget https://github.com/tudelft3d/3dfier/archive/v0.9.6.tar.gz`
+
+To use the [build script](https://github.com/tudelft3d/3dfier/blob/master/ressources/build_ubuntu1604.sh) run:
+
+`build_ubuntu.sh /opt`
+
+Where `/opt` is the directory where *LASzip*, *libLAS* and *3dfier* will be installed.
