@@ -1,5 +1,6 @@
 * Install
     * [[Building on Ubuntu 14.04 LTS]]
+    * [[Building on Ubuntu 16.04 LTS]]
     * [[Building on Windows 10]]
 * Data preparation
     * [[Extracting building footprints from OpenStreetMap]]
