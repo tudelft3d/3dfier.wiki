@@ -21,12 +21,12 @@ In this tutorial we will briefly demonstrate how to generate a 3D model with it,
 
 The software is command-line, that is, it doesn't have a graphical interface.
 However, it is still very simple to use.
-The first step is to install it following the instructions on its <a href="https://github.com/tudelft3d/3dfier">Github page</a>.
-To test whether you installed it, just run `./3dfier` and you should get something like this:
+The first step is to install it following the instructions on its <a href="https://github.com/tudelft3d/3dfier">Github page</a>. If you are a Windows or Mac OS X user please download the latest pre-compiled binaries from the [releases page](https://github.com/tudelft3d/3dfier/releases). Download the archive and unzip in a easy to find location, not in the download folder of your browser. 
+To test whether you installed it correctly, just run `./3dfier` and you should get something like this:
 
 ```
 $ ./3dfier 
-3dfier Copyright (C) 2015-2016  3D geoinformation research group, TU Delft
+3dfier Copyright (C) 2015-2017  3D geoinformation research group, TU Delft
 This program comes with ABSOLUTELY NO WARRANTY.
 This is free software, and you are welcome to redistribute it
 under certain conditions; for details run 3dfier with the '--license' option.
