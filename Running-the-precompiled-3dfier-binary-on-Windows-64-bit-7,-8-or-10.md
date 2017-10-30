@@ -1,0 +1,19 @@
+There exists a ready-to-use version of 3dfier [0.9.7](https://github.com/tudelft3d/3dfier/releases/download/v0.9.7/3dfier-windows-x64-v0.9.7.zip) for Windows 64-bit. Note that this means that you cannot use this version if you use a 32-bit (x86) of the Windows operating system.
+
+3dfier is a command-line utility that does not have a graphical user interface (GUI). This means you need to run it from Command Prompt.
+You can do this by opening the Command Prompt and dragging the 3dfier program into the Command Prompt window. If you now press enter the 3dfier program should output:
+
+```
+3dfier Copyright (C) 2015-2017  3D geoinformation research group, TU Delft
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; for details run 3dfier with the '--license' option.
+
+Usage: 3dfier config.yml -o output.ext
+```
+
+If you see an error message instead of this text you may need to do one of the following:
+
+* Install the [Microsoft Visual C++ 2010 Redistributable](https://www.microsoft.com/en-us/download/confirmation.aspx?id=14632): Solves the issue where the MSCVR100.dll is missing.
+* Install the [Microsoft Visual C++ 2013 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784): Solves the issue where the MSCVR120.dll is missing.
+* Install the [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48145): Solves the issue where the MSCVR140.dll is missing.
