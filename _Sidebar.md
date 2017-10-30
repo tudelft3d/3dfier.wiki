@@ -7,6 +7,8 @@
     * [[Extracting building footprints from OpenStreetMap]]
 * Usage
     * [[General 3dfier tutorial to generate LOD1 models]]
+    * [[Generation of terrain]]
+
 * [[Output]]
     * [[OBJ]]
     * [[CityGML]]
