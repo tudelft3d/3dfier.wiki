@@ -49,7 +49,7 @@ Go to `Configuration Panel > System properties > Advanced > Environment Variable
 * `CGAL_DIR`=`C:\deps\CGAL`
 
 # 4. Compile 3dfier
-We are almost there. Download and extract the appropriate version or branch from the [github page](https://github.com/tudelft3d/3dfier). Then download [my custom Visual Studio file](https://www.dropbox.com/s/ala2wcbnfazc64p/3dfier.sln?dl=1) and overwrite `3dfier\vs_build\3dfier.sln`. Open `3dfier.sln` and click `Build > Build Solution`.
+We are almost there. Download and extract the appropriate version or branch from the [github page](https://github.com/tudelft3d/3dfier). Then download [my custom Visual Studio file](https://www.dropbox.com/s/uurperh2c5d3ekb/3dfier_vs_build.zip?dl=1) and overwrite the files in the `3dfier\vs_build\` directory. Open `3dfier.sln` and click `Build > Build Solution`.
 
 # 5. Gather the required DLL's for `3dfier.exe`
 The previous step should have generated an executable file: `3dfier\vs_build\x64\Release\3dfier.exe`. However, if you try to run it you will probably get an error about some missing dll. 
