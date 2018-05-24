@@ -1,11 +1,16 @@
 There exists a ready-to-use version of 3dfier [v1.0-RC2](https://github.com/tudelft3d/3dfier/releases/download/v1.0-RC2/3dfier-windows-x64-v1.0-RC2.zip) for Windows 64-bit. Note that this means that you cannot use this version if you use a 32-bit (x86) of the Windows operating system.
 
 3dfier is a command-line utility that does not have a graphical user interface (GUI). This means you need to run it from Command Prompt.
-You can do this by opening the Command Prompt and dragging the 3dfier program into the Command Prompt window. If you now add the text '--help' behind 3dfier.exe and press enter the 3dfier program should output:
+You can do this by opening the Command Prompt and dragging the 3dfier program into the Command Prompt window. If you now press enter the 3dfier program should output:
 
 ```
-Usage: 3dfier config.yml --OBJ myoutput.obj
-       3dfier config.yml --CityGML myoutput.gml
+3dfier Copyright (C) 2015-2018  3D geoinformation research group, TU Delft
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; for details run 3dfier with the '--license' option.
+
+ERROR: one YAML config file must be specified.
+
 Allowed options:
   --help                        View all options
   --version                     View version
