@@ -26,12 +26,28 @@ To test whether you installed it correctly, just run `./3dfier` and you should g
 
 ```
 $ ./3dfier 
-3dfier Copyright (C) 2015-2017  3D geoinformation research group, TU Delft
-This program comes with ABSOLUTELY NO WARRANTY.
-This is free software, and you are welcome to redistribute it
-under certain conditions; for details run 3dfier with the '--license' option.
-
-Usage: 3dfier config.yml -o output.ext
+Usage: 3dfier config.yml --OBJ myoutput.obj
+       3dfier config.yml --CityGML myoutput.gml
+Allowed options:
+  --help                        View all options
+  --version                     View version
+  --license                     View license
+  --OBJ arg                     Output
+  --OBJ-NoID arg                Output
+  --CityGML arg                 Output
+  --CityGML-Multifile arg       Output
+  --CityGML-IMGeo arg           Output
+  --CityGML-IMGeo-Multifile arg Output
+  --CityJSON arg                Output
+  --CSV-BUILDINGS arg           Output
+  --CSV-BUILDINGS-MULTIPLE arg  Output
+  --CSV-BUILDINGS-ALL-Z arg     Output
+  --Shapefile arg               Output
+  --Shapefile-Multifile arg     Output
+  --PostGIS arg                 Output
+  --PostGIS-Multi arg           Output
+  --PostGIS-PDOK arg            Output
+  --GDAL arg                    Output
 ```
 
 ## Short overview of 3dfier
@@ -96,8 +112,10 @@ In our case:
 ```
 lifting_options: 
   Building:
-    height_roof: percentile-90
-    height_floor: percentile-10
+    roof: 
+        height: percentile-90
+    floor: 
+        height: percentile-10
 ```
 
 the elevation of the 'roof' is at the 90th percentile of the elevation of all points that are within the building footprint.
@@ -106,14 +124,9 @@ The elevation of the bottom (that is, the ground plate) is at the 10th percentil
 You can play with these values and determine what works best for you.
 Some people prefer to rather use `height_roof: percentile-50` to get the height of the top at the median of all points.
 
-Another important option is the format of the resulting 3D city model:
+Another important option is the format of the resulting 3D city model. The options are shown above at [Installation of the software](https://github.com/tudelft3d/3dfier/wiki/General-3dfier-tutorial-to-generate-LOD1-models#installation-of-the-software). The option is passed as a command line argument.
 
-```
-output: 
-  format: OBJ
-```
-
-3dfier offers [OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file) and [CityGML](https://www.citygml.guru).
+3dfier offers [OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file), [CityGML](https://www.citygml.guru) and many more formats.
 OBJ is widely supported by 3D computer graphics software, so you can create a nice render of the 3D model:
 
 ![](https://www.citygml.org/tutorials/3dfier/ams-dof.png)
