@@ -26,8 +26,13 @@ To test whether you installed it correctly, just run `./3dfier` and you should g
 
 ```
 $ ./3dfier 
-Usage: 3dfier config.yml --OBJ myoutput.obj
-       3dfier config.yml --CityGML myoutput.gml
+3dfier Copyright (C) 2015-2018  3D geoinformation research group, TU Delft
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; for details run 3dfier with the '--license' option.
+
+ERROR: one YAML config file must be specified.
+
 Allowed options:
   --help                        View all options
   --version                     View version
