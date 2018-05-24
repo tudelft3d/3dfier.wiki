@@ -2,4 +2,4 @@ Available options are:
 
 **`Shapefile`**
 
-**`Shapefile-Multi`**
+**`Shapefile-Multifile`**
