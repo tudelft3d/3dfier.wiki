@@ -1,4 +1,4 @@
-There exists a ready-to-use version of 3dfier [0.9.7](https://github.com/tudelft3d/3dfier/releases/download/v0.9.7/3dfier-windows-x64-v0.9.7.zip) for Windows 64-bit. Note that this means that you cannot use this version if you use a 32-bit (x86) of the Windows operating system.
+There exists a ready-to-use version of 3dfier [v1.0-RC2](https://github.com/tudelft3d/3dfier/releases/download/v1.0-RC2/3dfier-windows-x64-v1.0-RC2.zip) for Windows 64-bit. Note that this means that you cannot use this version if you use a 32-bit (x86) of the Windows operating system.
 
 3dfier is a command-line utility that does not have a graphical user interface (GUI). This means you need to run it from Command Prompt.
 You can do this by opening the Command Prompt and dragging the 3dfier program into the Command Prompt window. If you now press enter the 3dfier program should output:
