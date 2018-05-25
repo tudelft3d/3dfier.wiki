@@ -142,7 +142,7 @@ Now we are ready to generate the 3D model.
 Generating the 3D model requires only one simple command:
 
 ```
-$ ../build/3dfier testarea_config.yml -o output/testarea.obj
+3dfier testarea_config.yml --OBJ output/testarea.obj
 ```
 
 3dfier will report on the process of the 3D generation, but overall for this example it should not take more than half a minute.
