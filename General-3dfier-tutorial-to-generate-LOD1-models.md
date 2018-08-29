@@ -149,7 +149,7 @@ Generating the 3D model requires only one simple command:
 If everything went well with the input data, the file should be available in the directory where you specified it (in our case in `/output`).
 
 If you generated an OBJ you can view it with the free software [MeshLab](http://meshlab.sourceforge.net).
-If you opted for CityGML you can visualise it with our free software [Azul](https://github.com/tudelft3d/azul).
+If you opted for CityGML you can visualise it with our free software [azul](https://github.com/tudelft3d/azul).
 
 An OBJ is composed of triangles, so the result will look like this:
 
