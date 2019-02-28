@@ -6,7 +6,7 @@ One popular way to generate 3D city models is extrusion: features from a 2D data
 The heights are usually obtained from laser scanning (e.g. the average elevation of all points within a footprint), from a cadastral database, or from volunteered geoinformation (e.g. using the number of floors).
 The first case is illustrated:
 
-![](/figs/extrusion.png)
+![](figs/extrusion.png)
 
 This is method is simple and straightforward.
 The resulting 3D city models, while simple (they have flat tops; the so-called LOD1 models), offer much advantantage over 2D datasets.
