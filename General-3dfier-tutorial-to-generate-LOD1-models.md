@@ -86,14 +86,14 @@ First familiarise yourself with the input datasets.
 In this example for 2D data we will use [BGT](https://www.kadaster.nl/bgt), that is, the Dutch large-scale topographic map. BGT is open data courtesy of [Kadaster](https://www.kadaster.nl), the national mapping agency of the Netherlands.
 The folder `bgt` contains the 2D dataset in multiple files. The area we will work on is the centre of Leiden (you can use the free [QGIS](http://www.qgis.org/en/site/) to view the files):
 
-![](/figs/leiden-bgt.png)
+![](figs/leiden-bgt.png)
 
 So the 2D dataset contains not only buildings, but also other features such as water, roads, and vegetation.
 
 For the elevation we will use the National height model of the Netherlands ([AHN](https://www.pdok.nl/nl/ahn3-downloads)). It is available as open data as well.
 The area comes in two files, both stored in the folder `ahn3`. Here is how the point cloud looks like (you can use the free software [CloudCompare](http://www.danielgm.net/cc/) for this):
 
-![](/figs/leiden-ahn3.png)
+![](figs/leiden-ahn3.png)
 
 The information about the input point clouds is noted in the configuration file as well:
 
@@ -134,7 +134,7 @@ Another important option is the format of the resulting 3D city model. The optio
 3dfier offers [OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file), [CityGML](https://www.citygml.guru) and many more formats.
 OBJ is widely supported by 3D computer graphics software, so you can create a nice render of the 3D model:
 
-![](/figs/ams-dof.png)
+![](figs/ams-dof.png)
 
 On the other hand, CityGML is a powerful 3D GIS format, enabling spatial analyses and structuring of objects.
 
@@ -153,17 +153,17 @@ If you opted for CityGML you can visualise it with our free software [azul](http
 
 An OBJ is composed of triangles, so the result will look like this:
 
-![](/figs/leiden-meshlab.png)
+![](figs/leiden-meshlab.png)
 
 3dfier also comes with a material file, so if you switch the corresponding options in MeshLab you can visualise different semantic classes:
 
-![](/figs/meshlab-options.png)
+![](figs/meshlab-options.png)
 
-![](/figs/leiden-meshlab-colors.png)
+![](figs/leiden-meshlab-colors.png)
 
 CityGML looks similar, but it offers an advanced data structure focusing on semantics and structuring of objects:
 
-![](/figs/leiden-azul.png)
+![](figs/leiden-azul.png)
 
 Congratulations, you have created a 3D city model!
 
