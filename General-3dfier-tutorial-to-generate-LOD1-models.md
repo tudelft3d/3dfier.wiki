@@ -149,7 +149,7 @@ Generating the 3D model requires only one simple command:
 If everything went well with the input data, the file should be available in the directory where you specified it (in our case in `/output`).
 
 If you generated an OBJ you can view it with the free software [MeshLab](http://meshlab.sourceforge.net).
-If you opted for CityJSON you can visualise it with our the [CityJSON web-viewer](https://tudelft3d.github.io/CityJSON-viewer/)
+If you opted for CityJSON you can visualise it with our [CityJSON web-viewer](https://tudelft3d.github.io/CityJSON-viewer/).
 
 An OBJ is composed of triangles, so the result will look like this:
 
@@ -161,9 +161,9 @@ An OBJ is composed of triangles, so the result will look like this:
 
 ![](figs/leiden-meshlab-colors.png)
 
-CityJSON looks similar, but it offers an advanced data structure focusing on semantics and structuring of objects:
+CityJSON looks similar:
 
-![](figs/leiden-azul.png)
+![](figs/delft-webviewer.png)
 
 Congratulations, you have created a 3D city model!
 
