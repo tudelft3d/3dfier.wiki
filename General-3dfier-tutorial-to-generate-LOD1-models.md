@@ -131,25 +131,25 @@ Some people prefer to rather use `height_roof: percentile-50` to get the height 
 
 Another important option is the format of the resulting 3D city model. The options are shown above at [Installation of the software](https://github.com/tudelft3d/3dfier/wiki/General-3dfier-tutorial-to-generate-LOD1-models#installation-of-the-software). The option is passed as a command line argument.
 
-3dfier offers [OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file), [CityGML](https://www.citygml.guru) and many more formats.
+3dfier offers [CityJSON](https://www.cityjson.org), [OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file), and many more formats.
 OBJ is widely supported by 3D computer graphics software, so you can create a nice render of the 3D model:
 
 ![](figs/ams-dof.png)
 
-On the other hand, CityGML is a powerful 3D GIS format, enabling spatial analyses and structuring of objects.
+On the other hand, CityJSON is a powerful 3D GIS format, enabling spatial analyses and structuring of objects.
 
-Now we are ready to generate the 3D model.
+Now we are ready to generate the 3D model, both in CityJSON and OBJ.
 Generating the 3D model requires only one simple command:
 
 ```
-3dfier testarea_config.yml --OBJ output/testarea.obj
+3dfier testarea_config.yml --OBJ output/testarea.obj --CityJSON output/testarea.json
 ```
 
 3dfier will report on the process of the 3D generation, but overall for this example it should not take more than half a minute.
 If everything went well with the input data, the file should be available in the directory where you specified it (in our case in `/output`).
 
 If you generated an OBJ you can view it with the free software [MeshLab](http://meshlab.sourceforge.net).
-If you opted for CityGML you can visualise it with our free software [azul](https://github.com/tudelft3d/azul).
+If you opted for CityJSON you can visualise it with our the [CityJSON web-viewer](https://tudelft3d.github.io/CityJSON-viewer/)
 
 An OBJ is composed of triangles, so the result will look like this:
 
@@ -161,7 +161,7 @@ An OBJ is composed of triangles, so the result will look like this:
 
 ![](figs/leiden-meshlab-colors.png)
 
-CityGML looks similar, but it offers an advanced data structure focusing on semantics and structuring of objects:
+CityJSON looks similar, but it offers an advanced data structure focusing on semantics and structuring of objects:
 
 ![](figs/leiden-azul.png)
 
